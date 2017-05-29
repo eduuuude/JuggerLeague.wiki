@@ -21,7 +21,7 @@ Dotación de la infraestructura a la liga.
 * Consideración de desarrollo generalizado para poder soportar distintas ligas
 * Servicio de streaming funcional
 # Póster
-![Póster Juggerleague](https://drive.google.com/open?id=0B9X2XxrkxZ_8QVhwZGxNOFRtNlE)
+![Póster Juggerleague](http://haudahau.com/vadedos/wp-content/uploads/2017/05/Póster-JuggerLeague.jpg)
 # Planificación
 ![Planificación](https://lh5.googleusercontent.com/jfgT298fToIoFCfjGvlmFWHIHN3AMH3jZZgwQhsyrD9jQydVKSgG53FGUkjdp-SKcqhgLB7h4MuxtcHs6OuBFNnQZIYdOSgAUC55y11HN_vBCxZdzCOLAx7WoHebQ-GDXTOGGw6GYfs)
 # Arquitectura
@@ -70,7 +70,7 @@ Es la última semana de curso y tenemos que presentar en las dos asignaturas (Te
 En esta sección iremos colocando imágenes de cómo va avanzando la plataforma y de su aspecto.
 # Links de interés
 * [Juggernaut Project](http://bilbaodynamics.com/juggernaut-intro)
-# Participantes [Editar]
+# Participantes
 * Jimena Cabrejas
 * Lucía Conde
 * Eneko Montero
