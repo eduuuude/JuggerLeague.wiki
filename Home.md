@@ -23,7 +23,7 @@ Dotación de la infraestructura a la liga.
 # Póster
 ![Póster Juggerleague](http://haudahau.com/vadedos/wp-content/uploads/2017/05/Póster-JuggerLeague.jpg)
 # Planificación
-![Planificación](http://haudahau.com/vadedos/wp-content/uploads/2017/05/gannt.png)
+![Planificación](http://haudahau.com/vadedos/wp-content/uploads/2017/06/gantt1.jpg)
 # Arquitectura
 ![Arquitectura](https://lh5.googleusercontent.com/BijFANnl9EKxcAEEYXlGX5Idg1-jlArhb7cRQdkOc4b_ym6SQ4Jb5s_Hkz4BA16vMip2O84x2bWdKGSNDRSSaeU32kdFCQ6a-GY_VNocIxOfBut_Ei0QeFRHjYFumgKO_Q4vNE6iCa0)
 # Funcionalidades
